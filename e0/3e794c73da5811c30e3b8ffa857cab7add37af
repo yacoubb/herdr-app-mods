@@ -1,0 +1,29 @@
+README.md
+  s_9d247d17abbbac::t_4f9123a1babd17 44-47,82
+wayfinder/RECIPE.md
+  s_9d247d17abbbac::t_3a01ddfe7cccfe 80-134,162,187
+wayfinder/mods/wayfinder/.gitignore
+  s_9d247d17abbbac::t_98a644c78fb8da 1-2
+wayfinder/mods/wayfinder/data.js
+  s_9d247d17abbbac::t_a4d1513343d30f 3-11,47-90,92,94-111,116-120,143-180,191-205,209-245,248,253,267-270,272-274,276,280-282,285-286,288,291-293,296,304,306-308,311-322,324
+wayfinder/mods/wayfinder/icons/fog.svg
+  s_9d247d17abbbac::t_9c6a657c8b0d49 1
+wayfinder/mods/wayfinder/main.js
+  s_9d247d17abbbac::t_e26f8cade0e12c 3-4,6,8-9,11-16,55-56,58,63,67-70,72-77,81,83-86,88,91,96-97,101,103-104,107,110,122,125,143,159-162,167-168,177,195,206-207,218-228,237,239-241,248,260-265,298-301,315-319,321-328,343-344,346,350-352,354,356-357,359,361,364-383,388-390,393-396,400,403,405-414,417-430,433-435
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "e03e794c73da5811c30e3b8ffa857cab7add37af",
+  "prompts": {},
+  "sessions": {
+    "s_9d247d17abbbac": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "6f659491-4af2-42f8-ba64-941150a18bcf",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Yacoub Ahmed <yacoub@cynomi.com>"
+    }
+  }
+}
