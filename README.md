@@ -74,7 +74,10 @@ Claiming, resolving and adding tickets is the `/wayfinder` skill's job.
 
 Ask your agent:
 
-> Add the github mod from https://github.com/yacoubb/herdr-app-mods/tree/main/github to my Herdr app.
+> Add the github mod from https://github.com/yacoubb/herdr-app-mods/tree/main/github to my Herdr app, with the optional hook that shows which Claude Code session is on which PR.
+
+The hook isn't a file here: `github/RECIPE.md` tells your agent how to build it.
+Leave that part out if you only want the panel.
 
 By hand:
 

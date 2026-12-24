@@ -34,7 +34,7 @@ It opens a tab in the background and types `command` into its shell:
 A Claude Code or Codex session shows on a PR when its terminal is on the PR's branch, and a closed Codex session when it started there.
 
 Claude Code sessions can also say what they did, whatever branch they are on.
-For that, a hook of yours writes `~/.claude/pr-sessions/<session id>.json` and labels the terminal with `hc label $HC_TERMINAL_ID claude.session=<session id>`:
+For that, a hook (your agent can build it from the mod's `RECIPE.md`, "Optional: show which Claude Code session is on which PR") writes `~/.claude/pr-sessions/<session id>.json` and labels the terminal with `hc label $HC_TERMINAL_ID claude.session=<session id>`:
 
 ```json
 {

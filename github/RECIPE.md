@@ -47,6 +47,37 @@ Colours are the theme's: `ansi2` good, `ansi1` bad, `ansi3` in progress, halfway
 - Files read outside its folder: `~/.claude/projects`, `~/.claude/pr-sessions` and `~/.codex/sessions`, for the sessions' names, folders and branches.
 - Files written: `data/github`, `data/github-shared` and `data/github-media` in Herdr's folder. Attachments are deleted after 30 days.
 
+## Optional: show which Claude Code session is on which PR
+
+Without this, an open session shows on a PR only while its terminal is on the PR's branch, and closed Claude Code sessions don't show.
+With it, a session shows on every PR it opened, pushed to, edited, reviewed or commented on, and can be resumed from there once closed.
+
+When you install the mod, offer this to the person.
+If they want it, write the hooks yourself: one small script, added to `~/.claude/settings.json` next to the hooks already there.
+
+1. **`SessionStart`:** when `$HC_TERMINAL_ID` is set, run `hc label $HC_TERMINAL_ID claude.session=<session_id>`.
+   It must run on resume and clear too, since the id changes.
+2. **`PostToolUse`** for `Bash`, and for the GitHub MCP server's writing tools if the person has one: work out from the tool's input and output which PRs the call changed, and merge them into `~/.claude/pr-sessions/<session_id>.json`.
+   The format is in `mods/github/README.md`, "Which sessions show on a PR"; times are in milliseconds.
+
+| The call | Record |
+|---|---|
+| `gh pr create` | `created`, for the PR link it prints |
+| `gh stack submit`, `push` or `sync` | `created` or `pushed`, for each PR link it prints |
+| `git push` | the branch, under `branches`, from the `-> branch` lines it prints; never the main branch |
+| `gh pr edit`, `ready`, `merge`, `close`, `reopen` | `updated` |
+| `gh pr comment` | `commented` |
+| `gh pr review` | `reviewed` |
+| `gh api` writing to `repos/<owner>/<repo>/pulls/<n>/…` or `issues/<n>/…` | `reviewed` for `reviews`, `commented` for `comments`, else `updated` |
+
+- Commands that only read (`gh pr view`, `list`, `diff`, `checks`) record nothing: looking at a PR isn't working on it.
+- With no PR number in the command, use the branch checked out where it ran; with no `--repo` or link, that folder's `origin`. A leading `cd <folder> &&` changes that folder.
+- Ignore what is inside quotes and here-documents: a PR body can mention `gh pr merge 12`.
+- Keep one file per session and write it whole (a temporary file, then a rename): the panel watches the folder.
+- The hook never blocks or fails a tool call: on any error it exits 0.
+
+Done when a session that runs `gh pr create` appears as a chip on the new PR within a few seconds, and clicking the chip goes to its tab.
+
 ## Watch out
 
 - Herdr docks a new mod, and adds its link handler, only in a personal layout: on a shipped one nothing appears. Clone the layout first (`layout.clone`), then add the mod.
