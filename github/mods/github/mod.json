@@ -1,0 +1,9 @@
+{
+  "place": "right",
+  "size": 480,
+  "title": "GitHub",
+  "overlay": { "width": 640, "height": 860 },
+  "link_handlers": [
+    { "kind": "url", "pattern": "(?i)^https://github\\.com/[\\w.-]+/[\\w.-]+/(?:pull|stack)/[1-9][0-9]*(?:$|[/?#])" }
+  ]
+}
