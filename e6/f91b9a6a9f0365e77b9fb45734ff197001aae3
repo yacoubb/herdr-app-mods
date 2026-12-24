@@ -1,0 +1,125 @@
+README.md
+  s_d4efe606f44f44::t_ba48c1eea99915 7,12,73-93,103-109
+github/RECIPE.md
+  s_d4efe606f44f44::t_d2317e86e6df53 1-65
+github/mods/github/.gitignore
+  s_d4efe606f44f44::t_168446173af5b4 1
+github/mods/github/README.md
+  s_d4efe606f44f44::t_2fa0d4f9412775 1-56
+github/mods/github/agents.js
+  s_d4efe606f44f44::t_c3384b7453b488 1-274
+github/mods/github/approve.js
+  s_d4efe606f44f44::t_c03737dd79cb03 1-121
+github/mods/github/attachments.js
+  s_d4efe606f44f44::t_e2ab9bef661ab5 1-43
+github/mods/github/browse.js
+  s_d4efe606f44f44::t_2e5080ec3e05a9 1-10
+github/mods/github/checks.js
+  s_d4efe606f44f44::t_76214ac65c32c1 1-77
+github/mods/github/cli.mjs
+  s_d4efe606f44f44::t_7f1cd2a51588b0 1-270
+github/mods/github/closed.mjs
+  s_d4efe606f44f44::t_1b6ee7486ccefc 1-103
+github/mods/github/colors.js
+  s_d4efe606f44f44::t_a143f40ee5cab1 1-36
+github/mods/github/config.js
+  s_d4efe606f44f44::t_92be258205f292 1-59
+github/mods/github/data.js
+  s_d4efe606f44f44::t_14045c5097c135 1-133
+github/mods/github/detail-view.js
+  s_d4efe606f44f44::t_f6cd62a5a56355 1-525
+github/mods/github/github.svg
+  s_d4efe606f44f44::t_924e85cd50985d 1
+github/mods/github/icons/check.svg
+  s_d4efe606f44f44::t_8bbd1835f4927c 1
+github/mods/github/icons/chevron-down.svg
+  s_d4efe606f44f44::t_3a501a723e824b 1
+github/mods/github/icons/chevron.svg
+  s_d4efe606f44f44::t_d9eaa89a42039d 1
+github/mods/github/icons/clock.svg
+  s_d4efe606f44f44::t_e23fe80ffca541 1
+github/mods/github/icons/close.svg
+  s_d4efe606f44f44::t_59534be73f0129 1
+github/mods/github/icons/comment.svg
+  s_d4efe606f44f44::t_aa0083f7fcbaf9 1
+github/mods/github/icons/copy.svg
+  s_d4efe606f44f44::t_996539dce762af 1
+github/mods/github/icons/file.svg
+  s_d4efe606f44f44::t_00433f91cc0b1d 1
+github/mods/github/icons/link.svg
+  s_d4efe606f44f44::t_0c65f2bd9c24ae 1
+github/mods/github/icons/merge.svg
+  s_d4efe606f44f44::t_5b8ca095d9db6f 1
+github/mods/github/icons/open.svg
+  s_d4efe606f44f44::t_664ebd4f6ad2cd 1
+github/mods/github/icons/pr.svg
+  s_d4efe606f44f44::t_50e18087dad4bc 1
+github/mods/github/icons/refresh.svg
+  s_d4efe606f44f44::t_6469293335d027 1
+github/mods/github/icons/resume.svg
+  s_d4efe606f44f44::t_3a51637464fff8 1
+github/mods/github/icons/review.svg
+  s_d4efe606f44f44::t_b73ed03913a3e1 1
+github/mods/github/icons/search.svg
+  s_d4efe606f44f44::t_367166f0dbb93a 1
+github/mods/github/icons/skip.svg
+  s_d4efe606f44f44::t_7798938ff23917 1
+github/mods/github/icons/spinner.svg
+  s_d4efe606f44f44::t_03c623416e4d6d 1
+github/mods/github/icons/stack.svg
+  s_d4efe606f44f44::t_f8ff4537139493 1
+github/mods/github/icons/star-filled.svg
+  s_d4efe606f44f44::t_1d101122acb3eb 1
+github/mods/github/icons/star.svg
+  s_d4efe606f44f44::t_46f200438d4bcc 1
+github/mods/github/icons/text.svg
+  s_d4efe606f44f44::t_5221a8ede83d43 1
+github/mods/github/link.js
+  s_d4efe606f44f44::t_469addb6ad7fac 1-12
+github/mods/github/list-view.js
+  s_d4efe606f44f44::t_9221b87dc73614 1-729
+github/mods/github/lists.js
+  s_d4efe606f44f44::t_5f77712dab7aa7 1-405
+github/mods/github/main.js
+  s_d4efe606f44f44::t_75ec09409b6768 1-492
+github/mods/github/media.js
+  s_d4efe606f44f44::t_7bce0fc63730da 1-113
+github/mods/github/media.mjs
+  s_d4efe606f44f44::t_29e89fe36ef73c 1-114
+github/mods/github/merge.js
+  s_d4efe606f44f44::t_cfa4987ae1ba0f 1-137
+github/mods/github/mod.json
+  s_d4efe606f44f44::t_85ca04cb3e30ac 1-9
+github/mods/github/place.js
+  s_d4efe606f44f44::t_84306d9d4c927c 1-34
+github/mods/github/queue.js
+  s_d4efe606f44f44::t_59cffe48e2cf4f 1-199
+github/mods/github/refs.js
+  s_d4efe606f44f44::t_7b82e7626a0edc 1-35
+github/mods/github/search.js
+  s_d4efe606f44f44::t_fd7aa428bfface 1-44
+github/mods/github/sessions.js
+  s_d4efe606f44f44::t_e433eee4fdf17b 1-29
+github/mods/github/shared.js
+  s_d4efe606f44f44::t_ce03be988a1ab0 1-80
+github/mods/github/store.js
+  s_d4efe606f44f44::t_c00d76cdbc911f 1-119
+github/mods/github/work.js
+  s_d4efe606f44f44::t_49627da8437dd4 1-59
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "e6f91b9a6a9f0365e77b9fb45734ff197001aae3",
+  "prompts": {},
+  "sessions": {
+    "s_d4efe606f44f44": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "d58d5b5f-6152-4640-b022-836358c6406c",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "Yacoub Ahmed <yacoub@cynomi.com>"
+    }
+  }
+}
